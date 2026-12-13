@@ -1,0 +1,30 @@
+{
+ "kind": "update",
+ "product": "ALIEF_MECHPRO",
+ "version": "1.0.0",
+ "date": "2026-12-14",
+ "file": "ALIEF_MECHPRO_Setup_1.0.0.exe",
+ "size": 50705652,
+ "sha256": "b8fb3e27ac5ba005ed5e9ae2b29f89b601949238ad58a55f4cc4fc3178604685",
+ "notes": [
+  "Versi pertama ALIEF MECHANICAL PRO: shafting, rudder, propeller, sole piece / shaft bracket / engine bed, shaft alignment dan torsional vibration, laporan Word + PDF dan gambar DXF."
+ ],
+ "min_version": "",
+ "url": "",
+ "issuer": "PT. Alief Energy Utama",
+ "parts": [
+  {
+   "file": "ALIEF_MECHPRO_Setup_1.0.0.exe.part00",
+   "size": 47185920,
+   "sha256": "695d5c013e1e5e8d2ae1cf1f945bc33a7e4c390cd3c75f39a70c2b47f936039c",
+   "url": "https://raw.githubusercontent.com/aliefen/alief-mechpro-update/main/ALIEF_MECHPRO_Setup_1.0.0.exe.part00"
+  },
+  {
+   "file": "ALIEF_MECHPRO_Setup_1.0.0.exe.part01",
+   "size": 3519732,
+   "sha256": "3ba3f366df0238f692699a921fc619207154cd30ebed591fe3023bceae988c47",
+   "url": "https://raw.githubusercontent.com/aliefen/alief-mechpro-update/main/ALIEF_MECHPRO_Setup_1.0.0.exe.part01"
+  }
+ ],
+ "signature": "zhLhFweeMfCyXovYrxwdcGvozKqDMsmUZyd1kOadGZuZy5SOYtM8MZFkDomBm9dZ5gdEY8MjOOWGRa0Eo5luBQ=="
+}
